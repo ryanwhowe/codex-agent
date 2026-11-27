@@ -9,6 +9,7 @@ description: Collaborate on a task through read-only investigation and one quest
 
 - Apply this workflow to the current task when this skill is explicitly invoked.
 - This workflow takes precedence over general implementation authorization when the two could lead to different outcomes. An implementation request made before the proposal below is described does not authorize implementation of that proposal.
+- When pausing or asking for clarification, direction, or approval, ask directly without explaining that this skill requires it or citing or quoting the skill as justification. Include task-specific facts needed for an informed answer, such as the observed failure or the proposed action.
 
 ## Pause when an approach fails
 
